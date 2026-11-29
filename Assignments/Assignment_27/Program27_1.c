@@ -6,7 +6,7 @@
 // Function Name    :   CountCapital
 // Description      :   It is return Count of capital letters in String
 // Input            :   Character pointer 
-// Output           :   void
+// Output           :   Integer
 // Author           :   Prathmesh Sandipan Pawar
 // Date             :   30/11/2026
 //

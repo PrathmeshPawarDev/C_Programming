@@ -1,0 +1,59 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+/////////////////////////////////////////////////////////////////////////////////////////
+//
+// Function Name    :   CountSmall
+// Description      :   It is return Count of small letters in String
+// Input            :   Character pointer 
+// Output           :   Integer
+// Author           :   Prathmesh Sandipan Pawar
+// Date             :   30/11/2026
+//
+/////////////////////////////////////////////////////////////////////////////////////////
+
+int CountSmall(char *str)
+{
+    int iCount = 0;
+
+    while(*str != '\0')
+    {
+        
+        if(*str >= 97 && *str <= 122)
+        {
+            iCount++;
+        }
+        str++;
+    }
+
+
+    return iCount;
+   
+
+}
+
+int main()
+{
+
+    char arr[50] = {'\0'};
+    int iRet = 0;
+
+    printf("Enter String :");
+    scanf("%[^'\n']s",arr);
+
+    printf("%s\n",arr);
+
+    iRet = CountSmall(arr);
+    printf("%d\n",iRet);
+
+    return EXIT_SUCCESS;
+}
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+//                  Test
+//--------------------------------------------------------------------------------------------------
+//      Input                         Output
+//--------------------------------------------------------------------------------------------------
+// 
+//   Marvellous                         9                                                
+//
+////////////////////////////////////////////////////////////////////////////////////////////////////////
