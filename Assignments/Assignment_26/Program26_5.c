@@ -6,6 +6,7 @@
 //
 // Function Name    :   Display
 // Description      :   It is used to display Decimal,Octal,HexaDecimal of Character 
+// Input            :   character
 // Output           :   void
 // Author           :   Prathmesh Sandipan Pawar
 // Date             :   29/11/2026
