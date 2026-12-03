@@ -46,6 +46,7 @@ int main()
     if(ptr == NULL)
     {
         printf("Unable to allocate memory ");
+        return EXIT_FAILURE;
     }
 
     printf("Enter %d elements \n",iSize);

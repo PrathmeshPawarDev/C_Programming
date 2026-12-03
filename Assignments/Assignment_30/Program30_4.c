@@ -6,7 +6,7 @@
 //
 // Function Name    :   Range
 // Description      :   Its Display elements between starting and ending from array 
-// Input            :   Integer Array, Integer ,Integer
+// Input            :   Integer Array, Integer ,Integer ,Integer
 // Output           :   Void
 // Author           :   Prathmesh Sandipan Pawar
 // Date             :   3/12/2026
@@ -43,6 +43,7 @@ int main()
     if(ptr == NULL)
     {
         printf("Unable to allocate memory ");
+        return EXIT_FAILURE;
     }
 
     printf("Enter %d elements \n",iSize);
