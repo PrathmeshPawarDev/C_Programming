@@ -5,7 +5,7 @@
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////
 //
 // Function Name    :   FirstOcc
-// Description      :   Its return  the index of element from array 
+// Description      :   Its return First the index of element from array 
 // Input            :   Integer Array, Integer ,Integer
 // Output           :   Integer
 // Author           :   Prathmesh Sandipan Pawar
