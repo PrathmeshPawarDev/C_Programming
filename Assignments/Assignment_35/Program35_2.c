@@ -14,15 +14,16 @@
 
 int Max(int iNo)
 {
-    static int iDigit = 0, iMax = 0;
+    static int iDigit = 0, iMax = 0 ,iFlag = 0;
 
-    if(iNo < 0)
+    if(iFlag == 0)
     {
-        iNo = -iNo;
+        iMax = iNo % 10;
     }
 
     if (iNo != 0)
     {
+        iFlag = 1;
         iDigit = iNo % 10;
 
         if(iDigit > iMax)
