@@ -49,7 +49,7 @@ int main()
     int iRet = 0;
     InsertFirst(&head,7);
     InsertFirst(&head,6);
-    InsertFirst(&head,5);
+    InsertFirst(&head,4);
     InsertFirst(&head,4);
     InsertFirst(&head,3);
     InsertFirst(&head,2);
