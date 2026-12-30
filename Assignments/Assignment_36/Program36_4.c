@@ -31,15 +31,19 @@ void Display(PNODE first)
 int Maximum(PNODE first)
 {
     int iMax = 0;
-    iMax = first->data;
-    while(first != NULL)
+    if(first != NULL)
     {
-       if(first->data > iMax)
-       {
-         iMax = first->data;
-       }
-        first = first->next;
+        iMax = first->data;
+        while(first != NULL)
+        {
+        if(first->data > iMax)
+        {
+            iMax = first->data;
+        }
+            first = first->next;
+        }
     }
+    
     return iMax;
 }
 int main()
