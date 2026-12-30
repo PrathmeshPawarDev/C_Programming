@@ -28,16 +28,25 @@ void Display(PNODE first)
     }
     printf("NULL\n");
 }
-void DisplayEven(PNODE first)
+void DisplayPrime(PNODE first)
 {
-    printf("Even Elements in Linked List :\n");
+    int iFlag = 0;
+    printf("Prime Elements in Linked List :\n");
     while(first != NULL)
     {
-        if( (first->data % 2) == 0 )
+        for(int iCnt = 2 ;iCnt <= first->data/2;iCnt++)
         {
-           printf("|%d|->",first->data); 
+            if( (first->data % iCnt) == 0 )
+            {
+                iFlag = 1;
+            }
         }
         
+        if(iFlag == 0   && first->data > 1)
+        {
+            printf("|%d|->",first->data);
+        }
+        iFlag = 0;
         first = first->next;
     }
     printf("NULL\n");
@@ -49,14 +58,14 @@ int main()
     int iRet = 0;
     InsertFirst(&head,7);
     InsertFirst(&head,6);
+    InsertFirst(&head,5);
     InsertFirst(&head,4);
-    InsertFirst(&head,4);
-    InsertFirst(&head,3);
+    InsertFirst(&head,9);
     InsertFirst(&head,2);
     InsertFirst(&head,1);
     Display(head);
 
-    DisplayEven(head);
+    DisplayPrime(head);
 
 
     
